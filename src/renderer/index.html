@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>麻薯沙盒</title>
+<style>
+  :root {
+    --bg: #fbf7f2; --card: #ffffff; --ink: #4a3f38; --muted: #9b8e84;
+    --accent: #e8a87c; --line: #efe6dc; --ok: #6fae7a; --warn: #d98b6b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#2b2622; --card:#3a332e; --ink:#f0e8e0; --muted:#b5a89d; --line:#4a423b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); padding:20px; }
+  h1 { font-size:18px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:12px; margin-bottom:16px; }
+  #status { font-size:12px; padding:6px 10px; border-radius:8px; margin-bottom:14px; background:var(--line); }
+  #drop {
+    border:2px dashed var(--accent); border-radius:16px; padding:36px 16px; text-align:center;
+    background:var(--card); cursor:pointer; transition:.15s; color:var(--muted);
+  }
+  #drop.hot { background:var(--accent); color:#fff; }
+  #drop b { color:var(--ink); }
+  .row { display:flex; gap:10px; margin-top:14px; }
+  button { flex:1; padding:10px; border:none; border-radius:10px; background:var(--accent); color:#fff; font-size:14px; cursor:pointer; }
+  button.ghost { background:var(--line); color:var(--ink); }
+  #log { margin-top:14px; font-size:12px; white-space:pre-wrap; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px; min-height:80px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <h1>麻薯沙盒</h1>
+  <div class="sub">把软件拖进来运行，盒子里是随机、用完即弃的机器身份，真实系统不被触碰。独立产品，不是麻薯隔绝浏览器。</div>
+  <div id="status">检测中…</div>
+  <div id="drop">把 <b>.exe</b> 拖到这里，或点击选择</div>
+  <div class="row">
+    <button class="ghost" id="reset">重置盒子（清空假身份）</button>
+  </div>
+  <div id="log"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>

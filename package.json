@@ -1,0 +1,16 @@
+{
+  "name": "mochi-sandbox",
+  "productName": "麻薯沙盒",
+  "version": "0.1.0",
+  "private": true,
+  "description": "基于 Sandboxie-Plus 的隐私隔离沙盒：把软件拖进去运行，盒子里看到的是随机、用完即弃的机器身份，真实系统不被触碰。",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/identity.test.js"
+  },
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
