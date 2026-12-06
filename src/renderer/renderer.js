@@ -52,3 +52,15 @@ resetBtn.addEventListener('click', async () => {
 // Mochi 系列：用系统浏览器打开（主进程按白名单放行）
 document.querySelectorAll('.series a').forEach((a) =>
   a.addEventListener('click', () => window.mochi.openExternal(a.dataset.url)));
+
+// 打赏作者
+document.getElementById('support').addEventListener('click', () =>
+  window.mochi.openExternal('https://mochimind.cc/#support'));
+
+// 设置：关闭行为
+(async () => {
+  const sel = document.getElementById('closeAction');
+  const s = await window.mochi.getSettings();
+  sel.value = s.closeAction || 'ask';
+  sel.addEventListener('change', () => window.mochi.setSettings({ closeAction: sel.value }));
+})();

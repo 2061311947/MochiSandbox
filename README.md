@@ -45,6 +45,11 @@
 - [MochiBrowser 麻薯隔绝浏览器](https://mochimind.cc/browser/)
 - [MochiGit](https://mochimind.cc/git/)
 
+## 支持与联系
+
+- 打赏作者：<https://mochimind.cc/#support>
+- 联系邮箱：2061311947liu@gmail.com
+
 ## 许可
 
 本项目以 **GPLv3** 发布（Sandboxie-Plus 为 GPLv3，衍生使用需随之开源）。发布安装包时附带完整源码。

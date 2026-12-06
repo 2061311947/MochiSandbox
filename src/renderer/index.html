@@ -31,6 +31,11 @@
   .series h2 { font-size:12px; color:var(--muted); font-weight:normal; margin:0 0 8px; }
   .series a { display:inline-block; font-size:12px; color:var(--ink); text-decoration:none; background:var(--line); border-radius:8px; padding:5px 10px; margin:0 6px 6px 0; cursor:pointer; }
   .series a:hover { background:var(--accent); color:#fff; }
+  .settings { margin-top:16px; border-top:1px solid var(--line); padding-top:12px; font-size:12px; color:var(--muted); }
+  .settings h2 { font-size:12px; color:var(--muted); font-weight:normal; margin:0 0 8px; }
+  .settings label { display:block; margin:4px 0; color:var(--ink); cursor:pointer; }
+  .settings select { font-size:12px; padding:3px 6px; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+  #support { margin-top:10px; background:#d98b6b; }
 </style>
 </head>
 <body>
@@ -41,7 +46,18 @@
   <div class="row">
     <button class="ghost" id="reset">重置盒子（清空假身份）</button>
   </div>
+  <button id="support">☕ 打赏作者</button>
   <div id="log"></div>
+  <div class="settings">
+    <h2>设置</h2>
+    <label>点关闭按钮时：
+      <select id="closeAction">
+        <option value="ask">每次询问</option>
+        <option value="tray">最小化到托盘</option>
+        <option value="quit">直接退出</option>
+      </select>
+    </label>
+  </div>
   <div class="series">
     <h2>Mochi 系列</h2>
     <a data-url="https://mochimind.cc/">MochiMind</a>
