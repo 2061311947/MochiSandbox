@@ -38,6 +38,13 @@
 
 无需安装 Sandboxie 即可跑逻辑测试：`npm test`。
 
+## Mochi 系列
+
+- [MochiMind](https://mochimind.cc/)
+- [MochiPrint 魔法画板](https://canvas.mochimind.cc/intro/)
+- [MochiBrowser 麻薯隔绝浏览器](https://mochimind.cc/browser/)
+- [MochiGit](https://mochimind.cc/git/)
+
 ## 许可
 
 本项目以 **GPLv3** 发布（Sandboxie-Plus 为 GPLv3，衍生使用需随之开源）。发布安装包时附带完整源码。

@@ -7,7 +7,7 @@
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "test": "node test/identity.test.js"
+    "test": "node test/identity.test.js && node test/update-gate.test.js"
   },
   "license": "GPL-3.0-or-later",
   "devDependencies": {

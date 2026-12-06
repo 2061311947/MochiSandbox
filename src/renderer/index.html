@@ -27,6 +27,10 @@
   button { flex:1; padding:10px; border:none; border-radius:10px; background:var(--accent); color:#fff; font-size:14px; cursor:pointer; }
   button.ghost { background:var(--line); color:var(--ink); }
   #log { margin-top:14px; font-size:12px; white-space:pre-wrap; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px; min-height:80px; color:var(--muted); }
+  .series { margin-top:18px; border-top:1px solid var(--line); padding-top:12px; }
+  .series h2 { font-size:12px; color:var(--muted); font-weight:normal; margin:0 0 8px; }
+  .series a { display:inline-block; font-size:12px; color:var(--ink); text-decoration:none; background:var(--line); border-radius:8px; padding:5px 10px; margin:0 6px 6px 0; cursor:pointer; }
+  .series a:hover { background:var(--accent); color:#fff; }
 </style>
 </head>
 <body>
@@ -38,6 +42,13 @@
     <button class="ghost" id="reset">重置盒子（清空假身份）</button>
   </div>
   <div id="log"></div>
+  <div class="series">
+    <h2>Mochi 系列</h2>
+    <a data-url="https://mochimind.cc/">MochiMind</a>
+    <a data-url="https://canvas.mochimind.cc/intro/">MochiPrint 魔法画板</a>
+    <a data-url="https://mochimind.cc/browser/">MochiBrowser 麻薯隔绝浏览器</a>
+    <a data-url="https://mochimind.cc/git/">MochiGit</a>
+  </div>
   <script src="renderer.js"></script>
 </body>
 </html>

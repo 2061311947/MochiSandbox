@@ -48,3 +48,7 @@ resetBtn.addEventListener('click', async () => {
   const r = await window.mochi.reset();
   log(r.ok ? '盒子已重置，假身份已清空。' : '重置失败：' + r.msg);
 });
+
+// Mochi 系列：用系统浏览器打开（主进程按白名单放行）
+document.querySelectorAll('.series a').forEach((a) =>
+  a.addEventListener('click', () => window.mochi.openExternal(a.dataset.url)));
