@@ -4,6 +4,19 @@
 
 > 独立产品，**不是**麻薯隔绝浏览器（MochiBrowser），也不是 MochiMind 的更新。
 
+<p align="center"><img src="assets/mascot/xianing.png" width="230" alt="看板娘 匣宁" /></p>
+
+看板娘「**匣宁**」（匣=盒，宁=安宁）——裹着半透明护罩，守着封存好的小麻薯。
+
+<p align="center">
+  <img src="assets/mascot/wave.png" width="90" alt="挥手" />
+  <img src="assets/mascot/thumbsup.png" width="90" alt="竖拇指" />
+  <img src="assets/mascot/seal.png" width="90" alt="封存" />
+  <img src="assets/mascot/curious.png" width="90" alt="疑惑" />
+  <img src="assets/mascot/surprise.png" width="90" alt="吃惊" />
+  <img src="assets/mascot/sleep.png" width="90" alt="睡觉" />
+</p>
+
 ## 它解决什么
 
 很多桌面软件会读取机器的稳定标识（MachineGuid、计算机名、Windows 安装信息等）来“认出这台电脑”，卸载重装也认得出，并可能回传。麻薯沙盒让这些软件在一个隔离盒子里运行：

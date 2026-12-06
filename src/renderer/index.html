@@ -14,8 +14,11 @@
   }
   * { box-sizing: border-box; }
   body { margin:0; font-family:"Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); padding:20px; }
+  .header { display:flex; align-items:flex-start; gap:10px; margin-bottom:16px; }
+  .header .txt { flex:1; }
+  #mascot { width:96px; height:auto; flex:none; margin-top:-6px; filter:drop-shadow(0 3px 6px rgba(0,0,0,.12)); transition:opacity .15s; }
   h1 { font-size:18px; margin:0 0 4px; }
-  .sub { color:var(--muted); font-size:12px; margin-bottom:16px; }
+  .sub { color:var(--muted); font-size:12px; margin-bottom:0; }
   #status { font-size:12px; padding:6px 10px; border-radius:8px; margin-bottom:14px; background:var(--line); }
   #drop {
     border:2px dashed var(--accent); border-radius:16px; padding:36px 16px; text-align:center;
@@ -39,8 +42,13 @@
 </style>
 </head>
 <body>
-  <h1>麻薯沙盒</h1>
-  <div class="sub">把软件拖进来运行，盒子里是随机、用完即弃的机器身份，真实系统不被触碰。独立产品，不是麻薯隔绝浏览器。</div>
+  <div class="header">
+    <div class="txt">
+      <h1>麻薯沙盒</h1>
+      <div class="sub">把软件拖进来运行，盒子里是随机、用完即弃的机器身份，真实系统不被触碰。独立产品，不是麻薯隔绝浏览器。</div>
+    </div>
+    <img id="mascot" src="../../assets/mascot/xianing.png" alt="看板娘 匣宁" title="匣宁" />
+  </div>
   <div id="status">检测中…</div>
   <div id="drop">把 <b>.exe</b> 拖到这里，或点击选择</div>
   <div class="row">

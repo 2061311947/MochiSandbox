@@ -6,14 +6,20 @@ const resetBtn = document.getElementById('reset');
 
 function log(msg) { logEl.textContent = msg; }
 
+// 看板娘匣宁：按状态切表情
+const mascotEl = document.getElementById('mascot');
+function setMascot(name) { if (mascotEl) mascotEl.src = '../../assets/mascot/' + name + '.png'; }
+
 (async () => {
   const s = await window.mochi.checkSandboxie();
   if (s.available) {
     statusEl.textContent = '✓ 已检测到 Sandboxie-Plus：' + s.installDir;
     statusEl.style.color = 'var(--ok)';
+    setMascot('xianing');
   } else {
     statusEl.textContent = '⚠ 未检测到 Sandboxie-Plus，请先安装后重启本程序。';
     statusEl.style.color = 'var(--warn)';
+    setMascot('curious');
   }
 })();
 
@@ -23,8 +29,10 @@ async function runProgram(programPath) {
   const r = await window.mochi.launch(programPath);
   if (r.ok) {
     log('已启动。本次盒子身份：\n' + JSON.stringify(r.identity, null, 2));
+    setMascot('thumbsup');
   } else {
     log('启动失败：' + r.msg);
+    setMascot('surprise');
   }
 }
 
@@ -47,6 +55,7 @@ resetBtn.addEventListener('click', async () => {
   log('正在重置盒子…');
   const r = await window.mochi.reset();
   log(r.ok ? '盒子已重置，假身份已清空。' : '重置失败：' + r.msg);
+  setMascot(r.ok ? 'seal' : 'surprise');
 });
 
 // Mochi 系列：用系统浏览器打开（主进程按白名单放行）
