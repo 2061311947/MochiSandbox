@@ -14,8 +14,13 @@ const fs = require('fs');
 const { fileURLToPath } = require('url');
 
 const DEFAULT_URL = 'https://mochimind.cc/sandbox/version.json';
-const DEFAULT_PAGE = 'https://mochimind.cc/sandbox/';
-const PAGE_PREFIXES = ['https://mochimind.cc/', 'https://www.mochimind.cc/', 'https://github.com/2061311947/MochiMind-site/'];
+// 「下载新版本」打开的页面。mochimind.cc/sandbox/ 介绍页暂未上线，先指向仓库 Releases（真实存在）。
+const DEFAULT_PAGE = 'https://github.com/2061311947/MochiSandbox/releases';
+const PAGE_PREFIXES = [
+  'https://github.com/2061311947/MochiSandbox/',
+  'https://mochimind.cc/', 'https://www.mochimind.cc/',
+  'https://github.com/2061311947/MochiMind-site/',
+];
 const CHECK_INTERVAL = 6 * 3600 * 1000; // 启动一次，之后每 6 小时
 const FETCH_TIMEOUT = 6000;
 const MAX_BYTES = 64 * 1024;
