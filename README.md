@@ -57,6 +57,7 @@
 - [MochiPrint 魔法画板](https://canvas.mochimind.cc/intro/)
 - [MochiBrowser 麻薯隔绝浏览器](https://mochimind.cc/browser/)
 - [MochiGit](https://mochimind.cc/git/)
+- [MochiManage 手机空间管家](https://mochimind.cc/manage/)
 
 ## 支持与联系
 
